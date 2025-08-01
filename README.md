@@ -22,10 +22,10 @@ Need more help? Join our [developer community on Slack](https://join.slack.com/t
 Run the following command from your project directory to install the package from npm:
 
 ```bash
-npm install notion-sdk@1.0.0
+npm install notion-sdk-ts@1.0.0
 ```
 
-For additional package details, see the [Npm page for the notion-sdk@1.0.0 npm](https://www.npmjs.com/package/notion-sdk/v/1.0.0).
+For additional package details, see the [Npm page for the notion-sdk-ts@1.0.0 npm](https://www.npmjs.com/package/notion-sdk-ts/v/1.0.0).
 
 ## Test the SDK
 
@@ -59,7 +59,7 @@ The following parameters are configurable for the API Client:
 The API client can be initialized as follows:
 
 ```ts
-import { Client } from 'notion-sdk';
+import { Client } from 'notion-sdk-ts';
 
 const client = new Client({
   bearerAuthCredentials: {

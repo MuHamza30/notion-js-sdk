@@ -22,7 +22,7 @@ Documentation for accessing and setting credentials for bearerAuth.
 You must provide credentials in the client as shown in the following code snippet.
 
 ```ts
-import { Client } from 'notion-sdk';
+import { Client } from 'notion-sdk-ts';
 
 const client = new Client({
   bearerAuthCredentials: {

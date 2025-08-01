@@ -13,7 +13,7 @@ The following parameters are configurable for the API Client:
 The API client can be initialized as follows:
 
 ```ts
-import { Client } from 'notion-sdk';
+import { Client } from 'notion-sdk-ts';
 
 const client = new Client({
   bearerAuthCredentials: {

@@ -29,7 +29,7 @@
     "trailingComma": "es5",
     "quoteProps": "preserve"
   },
-  "name": "notion-sdk",
+  "name": "notion-sdk-ts",
   "description": "Notion API is a REST API that enables programmatic access to Notion workspaces, allowing developers to create, read, update, and manage databases, pages, blocks, users, and comments through authenticated endpoints. It provides comprehensive functionality for querying databases, managing page content, and searching across shared workspaces ",
   "author": {
     "name": "Muhammad Hamza Shahzad",
